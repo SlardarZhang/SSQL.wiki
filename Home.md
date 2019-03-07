@@ -69,6 +69,6 @@ PHP connect to MySQL / Microsoft SQL Server / MongoDB / Oracle / PostgreSQL by a
       * [mongodb_id](https://github.com/SlardarZhang/SSQL/wiki/mongodb_id)
       * [free_cursor](https://github.com/SlardarZhang/SSQL/wiki/free_cursor)
       * [ping](https://github.com/SlardarZhang/SSQL/wiki/ping)
-   * [MongoDB SQL Mode Supporting](https://github.com/SlardarZhang/SSQL/wiki/MongoDB_SQL)
+   * [MongoDB SQL Mode Supporting](https://github.com/SlardarZhang/SSQL/wiki/MongoDB-SQL-Mode-Supporting)
    * [Error data structure](https://github.com/SlardarZhang/SSQL/wiki/Error-data-structure)
 <!--te-->
