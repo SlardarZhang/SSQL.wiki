@@ -1,4 +1,3 @@
-## get_prev
 ````
 Get previous result.
 Only working with cursor mode enabled.
