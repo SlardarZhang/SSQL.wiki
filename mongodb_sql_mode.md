@@ -8,4 +8,4 @@ Default value is `FALSE`.
 ````
 If you want to execute SQL statement, you can set this be [TRUE]
 ````
-More details, please check [MongoDB SQL Mode Supporting](https://github.com/SlardarZhang/SSQL/wiki/MongoDB_SQL)
+More details, please check [MongoDB SQL Mode Supporting](https://github.com/SlardarZhang/SSQL/wiki/MongoDB-SQL-Mode-Supporting)
