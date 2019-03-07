@@ -4,7 +4,7 @@
 PHP connect to MySQL / Microsoft SQL Server / MongoDB / Oracle / PostgreSQL by a easy way!
 ````
 <!--ts-->
-   * [Json configure file Keys]
+   * [Json configure file Keys](https://github.com/SlardarZhang/SSQL/wiki/Json-configure-file-Keys)
       * [type](https://github.com/SlardarZhang/SSQL/wiki/c_type)
       * [host](https://github.com/SlardarZhang/SSQL/wiki/c_host)
       * [username](https://github.com/SlardarZhang/SSQL/wiki/c_username)
