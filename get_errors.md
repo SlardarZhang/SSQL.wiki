@@ -13,4 +13,4 @@ get_errors($detial, $json)
 ````
 If no errors, will return `NULL`.
 ````
-More details please check [Error data structure](https://github.com/SlardarZhang/SSQL/wiki/error_structure)
+More details please check [Error data structure](https://github.com/SlardarZhang/SSQL/wiki/Error-data-structure)
