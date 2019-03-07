@@ -1,4 +1,3 @@
-# Functions
 * [constructor](https://github.com/SlardarZhang/SSQL/wiki/constructor)
 * [query](https://github.com/SlardarZhang/SSQL/wiki/query)
   * [Execute SQL](https://github.com/SlardarZhang/SSQL/wiki/execute_sql)
