@@ -1,4 +1,3 @@
-## get_result
 ````
 Get current result.
 Only working with cursor mode enabled.
