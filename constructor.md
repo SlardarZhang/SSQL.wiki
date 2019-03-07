@@ -1,4 +1,3 @@
-## constructor
 ### Using:
 <details>
     <summary>Load configuration from a json file.</summary>
