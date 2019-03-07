@@ -1,4 +1,3 @@
-# MongoDB SQL Mode Supporting
 Example:
 ```sql
 INSERT INTO table_a(a) VALUES(SELECT a FROM table_b WHERE b=(SELECT b FROM table_C WHERE c=1));
