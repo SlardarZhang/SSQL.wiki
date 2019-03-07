@@ -1,7 +1,7 @@
 # MySQL
 query(`SQL statement`, `type`, `value1`, `value2` ...)
 ````
-   tring that contains one or more characters which specify the types for the corresponding bind variables:
+A string that contains one or more characters which specify the types for the corresponding bind variables:
 ````
 #### Type specification chars
 
