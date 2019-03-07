@@ -1,4 +1,3 @@
-## get_next
 ````
 Get next result.
 Only working with cursor mode enabled.
