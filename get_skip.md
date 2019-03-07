@@ -1,4 +1,3 @@
-## get_skip
 ````
 If have error, FALSE will be return, otherwise will return result.
 ````
