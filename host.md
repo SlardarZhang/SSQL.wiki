@@ -1,4 +1,5 @@
 ## host
+#### Host address.
 Value: `IP address` or `domain address`
 <br>
 Required: :heavy_check_mark:
