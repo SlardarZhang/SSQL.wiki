@@ -1,4 +1,3 @@
-# Json configure file Keys
 ````
 Configure file is json format, key name is case sensitive.
 ````
